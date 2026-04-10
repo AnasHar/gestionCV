@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RenderCV Web | Générateur de PDF</title>
+    <!-- Google Fonts for Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+    <!-- Feather icons for UI elements -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="dark-theme">
+    <div class="background-mesh"></div>
+    
+    <div class="app-container">
+        <!-- Header -->
+        <header class="glass-panel main-header">
+            <div class="logo">
+                <i data-feather="file-text" class="icon-brand"></i>
+                <h1>RenderCV <span>Web</span></h1>
+            </div>
+            <div class="header-actions">
+                <a href="https://rendercv.com/" target="_blank" class="link-btn">
+                    <i data-feather="external-link"></i> Documentation
+                </a>
+            </div>
+        </header>
+
+        <!-- Main Content (Split view) -->
+        <main class="workspace">
+            <section class="editor-section glass-panel">
+                <div class="panel-header">
+                    <h2>
+                        <i data-feather="code"></i> source.yaml
+                    </h2>
+                    <span class="badge">YAML</span>
+                </div>
+                
+                <form id="render-form">
+                    <div class="editor-wrapper">
+                        <!-- We include a default minimal valid RenderCV YAML for testing -->
+                        <textarea id="yaml-input" name="yaml_content" spellcheck="false" placeholder="Collez votre code YAML ici...  cv:
+  name: John Doe
+  email: john@example.com">cv:
+  name: Ana Sharnouch
+  email: anasharnouch@example.com
+  phone: +33 6 12 34 56 78
+  location: Paris, France
+  sections:
+    summary:
+      - This is a beautifully formatted CV generated from YAML using RenderCV and Typst.
+    education:
+      - institution: Université de Paris
+        area: Master en Informatique
+        date: 2021-09 to 2023-06
+design:
+  theme: classic</textarea>
+                    </div>
+                </form>
+            </section>
+
+            <section class="action-section">
+                <div class="action-card glass-panel text-center">
+                    <div class="icon-wrapper">
+                        <i data-feather="cpu"></i>
+                    </div>
+                    <h3>Générer le Document</h3>
+                    <p>Compile le code YAML ci-contre via le moteur Typst en un document PDF professionnel.</p>
+                    
+                    <!-- Feedback Alerts -->
+                    <div id="alert-box" class="alert hidden"></div>
+
+                    <button type="submit" form="render-form" id="generate-btn" class="btn primary-btn pulse-glow">
+                        <span class="btn-text">Exporter en PDF</span>
+                        <i data-feather="download" class="btn-icon"></i>
+                        <div class="loader hidden"></div>
+                    </button>
+                    
+                    <p class="hint-text"><i data-feather="info"></i> Le téléchargement démarrera automatiquement.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
