@@ -261,7 +261,7 @@ design:
   #   space_between_columns: 0.2cm
   #   allow_page_break: false
   #   short_second_row: false
-  #   degree_width: 1cm
+  #   degree_width: 1.3cm
   #   summary:
   #     space_above: 0.06cm
   #     space_left: 0cm

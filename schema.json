@@ -5264,8 +5264,8 @@
         },
         "degree_width": {
           "$ref": "#/$defs/TypstDimension",
-          "default": "1cm",
-          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1cm`."
+          "default": "1.3cm",
+          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1.3cm`."
         },
         "summary": {
           "$ref": "#/$defs/rendercv__schema__models__design__classic_theme__Summary__1",
@@ -5311,8 +5311,8 @@
         },
         "degree_width": {
           "$ref": "#/$defs/TypstDimension",
-          "default": "1cm",
-          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1cm`."
+          "default": "1.3cm",
+          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1.3cm`."
         },
         "summary": {
           "$ref": "#/$defs/rendercv__schema__models__design__classic_theme__Summary__2",
@@ -5358,8 +5358,8 @@
         },
         "degree_width": {
           "$ref": "#/$defs/TypstDimension",
-          "default": "1cm",
-          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1cm`."
+          "default": "1.3cm",
+          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1.3cm`."
         },
         "summary": {
           "$ref": "#/$defs/rendercv__schema__models__design__classic_theme__Summary__3",
@@ -5405,8 +5405,8 @@
         },
         "degree_width": {
           "$ref": "#/$defs/TypstDimension",
-          "default": "1cm",
-          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1cm`."
+          "default": "1.3cm",
+          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1.3cm`."
         },
         "summary": {
           "$ref": "#/$defs/rendercv__schema__models__design__classic_theme__Summary__4",
@@ -5452,8 +5452,8 @@
         },
         "degree_width": {
           "$ref": "#/$defs/TypstDimension",
-          "default": "1cm",
-          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1cm`."
+          "default": "1.3cm",
+          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1.3cm`."
         },
         "summary": {
           "$ref": "#/$defs/rendercv__schema__models__design__classic_theme__Summary__1",
@@ -5499,8 +5499,8 @@
         },
         "degree_width": {
           "$ref": "#/$defs/TypstDimension",
-          "default": "1cm",
-          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1cm`."
+          "default": "1.3cm",
+          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1.3cm`."
         },
         "summary": {
           "$ref": "#/$defs/rendercv__schema__models__design__classic_theme__Summary__5",
@@ -5546,8 +5546,8 @@
         },
         "degree_width": {
           "$ref": "#/$defs/TypstDimension",
-          "default": "1cm",
-          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1cm`."
+          "default": "1.3cm",
+          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1.3cm`."
         },
         "summary": {
           "$ref": "#/$defs/rendercv__schema__models__design__classic_theme__Summary__6",
@@ -5593,8 +5593,8 @@
         },
         "degree_width": {
           "$ref": "#/$defs/TypstDimension",
-          "default": "1cm",
-          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1cm`."
+          "default": "1.3cm",
+          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1.3cm`."
         },
         "summary": {
           "$ref": "#/$defs/rendercv__schema__models__design__classic_theme__Summary__7",
@@ -5640,8 +5640,8 @@
         },
         "degree_width": {
           "$ref": "#/$defs/TypstDimension",
-          "default": "1cm",
-          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1cm`."
+          "default": "1.3cm",
+          "description": "Width of the degree column. It can be specified with units (cm, in, pt, mm, em). For example, `0.1cm`. The default value is `1.3cm`."
         },
         "summary": {
           "$ref": "#/$defs/rendercv__schema__models__design__classic_theme__Summary__1",

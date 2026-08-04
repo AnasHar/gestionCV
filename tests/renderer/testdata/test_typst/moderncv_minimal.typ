@@ -69,7 +69,7 @@
   entries-space-between-columns: 0.3cm,
   entries-allow-page-break: false,
   entries-short-second-row: false,
-  entries-degree-width: 1cm,
+  entries-degree-width: 1.3cm,
   entries-summary-space-left: 0cm,
   entries-summary-space-above: 0.1cm,
   entries-highlights-bullet:  "•" ,
